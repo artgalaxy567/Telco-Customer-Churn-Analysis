@@ -2,7 +2,7 @@
 
 A Power BI dashboard that looks at which telecom customers leave and where churn is highest.
 
-![Dashboard](Dashboard.png)
+![Dashboard](Dashboard_1.png)
 
 ## Dataset
 Telco Customer Churn (Kaggle), 7,043 customers and 21 columns.
