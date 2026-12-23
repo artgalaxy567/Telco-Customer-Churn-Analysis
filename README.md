@@ -56,10 +56,8 @@ This project analyzes telecom customer data in Power BI to find why customers le
 
 ```text
 Customer-Churn-Analysis/
-├── data/
-│   └── telco_churn.csv
-├── images/
-│   └── Churn_Dashboard.png
-├── Churn_Dashboard.pbix
-└── README.md
+├── Customer Churn Analysis Dashboard.pbix
+├── Dashboard_1.png
+├── README.md
+└── telco_churn.csv
 ```
